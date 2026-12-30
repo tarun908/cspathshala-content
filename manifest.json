@@ -4,6 +4,10 @@
   {
    "file": "packs/sem4-dbms.json",
    "v": 1
+  },
+  {
+   "file": "packs/fix-explanations.json",
+   "v": 1
   }
  ]
 }

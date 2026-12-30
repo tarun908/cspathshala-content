@@ -1,0 +1,1056 @@
+{
+ "mcq": {
+  "abbr": [
+   [
+    "CPU stands for",
+    "Central Processing Unit",
+    "Visual Display Unit",
+    "Universal Serial Bus",
+    "Liquid Crystal Display",
+    "The CPU is the part that fetches, decodes and executes instructions."
+   ],
+   [
+    "Which short form is used for Central Processing Unit?",
+    "CPU",
+    "PPM",
+    "ALU",
+    "CU",
+    "The CPU is the part that fetches, decodes and executes instructions."
+   ],
+   [
+    "ALU stands for",
+    "Arithmetic Logic Unit",
+    "Integrated Circuit",
+    "Cathode Ray Tube",
+    "Control Unit",
+    "The ALU does the arithmetic and logical comparisons inside the CPU."
+   ],
+   [
+    "CU stands for",
+    "Control Unit",
+    "Visual Display Unit",
+    "Dots Per Inch",
+    "Central Processing Unit",
+    "The CU directs other parts by issuing control signals; it does not calculate."
+   ],
+   [
+    "RAM stands for",
+    "Random Access Memory",
+    "Compact Disc",
+    "Electrically Erasable Programmable Read Only Memory",
+    "Read Only Memory",
+    "RAM is volatile working memory: its contents are lost when power goes off."
+   ],
+   [
+    "ROM stands for",
+    "Read Only Memory",
+    "Programmable Read Only Memory",
+    "Hard Disk Drive",
+    "Compact Disc",
+    "ROM keeps its contents without power and holds start-up instructions."
+   ],
+   [
+    "PROM stands for",
+    "Programmable Read Only Memory",
+    "Read Only Memory",
+    "Electrically Erasable Programmable Read Only Memory",
+    "Digital Versatile Disc",
+    "PROM is blank when made and can be programmed only once."
+   ],
+   [
+    "EPROM stands for",
+    "Erasable Programmable Read Only Memory",
+    "Compact Disc",
+    "Hard Disk Drive",
+    "Random Access Memory",
+    "EPROM is erased with ultraviolet light and then programmed again."
+   ],
+   [
+    "Which short form is used for Erasable Programmable Read Only Memory?",
+    "EPROM",
+    "DVD",
+    "ROM",
+    "EEPROM",
+    "EPROM is erased with ultraviolet light and then programmed again."
+   ],
+   [
+    "EEPROM stands for",
+    "Electrically Erasable Programmable Read Only Memory",
+    "Digital Versatile Disc",
+    "Random Access Memory",
+    "Hard Disk Drive",
+    "EEPROM is erased electrically without removing the chip; flash memory grew from it."
+   ],
+   [
+    "SRAM stands for",
+    "Static Random Access Memory",
+    "Random Access Memory",
+    "Erasable Programmable Read Only Memory",
+    "Digital Versatile Disc",
+    "SRAM holds each bit in a flip-flop, is fast and needs no refreshing; it is used for cache."
+   ],
+   [
+    "DRAM stands for",
+    "Dynamic Random Access Memory",
+    "Compact Disc",
+    "Programmable Read Only Memory",
+    "Electrically Erasable Programmable Read Only Memory",
+    "DRAM holds each bit as a capacitor charge that must be refreshed; it is used for main memory."
+   ],
+   [
+    "HDD stands for",
+    "Hard Disk Drive",
+    "Dynamic Random Access Memory",
+    "Programmable Read Only Memory",
+    "Read Only Memory",
+    "A hard disk stores data magnetically on spinning platters."
+   ],
+   [
+    "SSD stands for",
+    "Solid State Drive",
+    "Digital Versatile Disc",
+    "Electrically Erasable Programmable Read Only Memory",
+    "Programmable Read Only Memory",
+    "An SSD uses flash memory with no moving parts, so it is faster than a hard disk."
+   ],
+   [
+    "CD stands for",
+    "Compact Disc",
+    "Read Only Memory",
+    "Erasable Programmable Read Only Memory",
+    "Static Random Access Memory",
+    "A standard CD holds about 700 MB and is read by a laser."
+   ],
+   [
+    "Which short form is used for Compact Disc?",
+    "CD",
+    "ROM",
+    "SSD",
+    "DVD",
+    "A standard CD holds about 700 MB and is read by a laser."
+   ],
+   [
+    "DVD stands for",
+    "Digital Versatile Disc",
+    "Compact Disc",
+    "Random Access Memory",
+    "Erasable Programmable Read Only Memory",
+    "A single-layer DVD holds 4.7 GB, far more than a CD."
+   ],
+   [
+    "USB stands for",
+    "Universal Serial Bus",
+    "Light Emitting Diode",
+    "Pages Per Minute",
+    "Cathode Ray Tube",
+    "USB connects devices such as keyboards and pen drives and can also supply power."
+   ],
+   [
+    "BIOS stands for",
+    "Basic Input Output System",
+    "Graphical User Interface",
+    "Operating System",
+    "Integrated Development Environment",
+    "BIOS tests the hardware at start-up and then loads the boot program."
+   ],
+   [
+    "UEFI stands for",
+    "Unified Extensible Firmware Interface",
+    "Command Line Interface",
+    "Graphical User Interface",
+    "Operating System",
+    "UEFI is the modern replacement for BIOS, with Secure Boot and large disk support."
+   ],
+   [
+    "POST stands for",
+    "Power On Self Test",
+    "Operating System",
+    "Unified Extensible Firmware Interface",
+    "Command Line Interface",
+    "POST checks memory and devices as soon as the computer is switched on."
+   ],
+   [
+    "SMPS stands for",
+    "Switched Mode Power Supply",
+    "High Definition Multimedia Interface",
+    "Video Graphics Array",
+    "Universal Serial Bus",
+    "The SMPS converts mains AC into the low DC voltages the computer parts need."
+   ],
+   [
+    "Which short form is used for Switched Mode Power Supply?",
+    "SMPS",
+    "ALU",
+    "DPI",
+    "UPS",
+    "The SMPS converts mains AC into the low DC voltages the computer parts need."
+   ],
+   [
+    "UPS stands for",
+    "Uninterruptible Power Supply",
+    "Cathode Ray Tube",
+    "Light Emitting Diode",
+    "Visual Display Unit",
+    "A UPS gives battery power during a power cut so that work can be saved."
+   ],
+   [
+    "VDU stands for",
+    "Visual Display Unit",
+    "High Definition Multimedia Interface",
+    "Light Emitting Diode",
+    "Switched Mode Power Supply",
+    "VDU is the general name for a screen that shows computer output."
+   ],
+   [
+    "LCD stands for",
+    "Liquid Crystal Display",
+    "Dots Per Inch",
+    "Arithmetic Logic Unit",
+    "Integrated Circuit",
+    "An LCD uses liquid crystals to control light from a backlight."
+   ],
+   [
+    "LED stands for",
+    "Light Emitting Diode",
+    "Cathode Ray Tube",
+    "Visual Display Unit",
+    "Control Unit",
+    "An LED is a diode that gives out light when current flows through it."
+   ],
+   [
+    "CRT stands for",
+    "Cathode Ray Tube",
+    "Video Graphics Array",
+    "Uninterruptible Power Supply",
+    "Control Unit",
+    "A CRT screen draws pictures with an electron beam on a phosphor coating."
+   ],
+   [
+    "OCR stands for",
+    "Optical Character Recognition",
+    "Secure Sockets Layer",
+    "Simple Mail Transfer Protocol",
+    "Programmable Read Only Memory",
+    "OCR turns printed or scanned text into editable characters."
+   ],
+   [
+    "Which short form is used for Optical Character Recognition?",
+    "OCR",
+    "PDF",
+    "DRAM",
+    "EDVAC",
+    "OCR turns printed or scanned text into editable characters."
+   ],
+   [
+    "OMR stands for",
+    "Optical Mark Recognition",
+    "Subscriber Identity Module",
+    "Short Message Service",
+    "Information Technology",
+    "OMR detects filled bubbles, as on exam answer sheets."
+   ],
+   [
+    "MICR stands for",
+    "Magnetic Ink Character Recognition",
+    "Enterprise Resource Planning",
+    "Wide Area Network",
+    "Network Interface Card",
+    "MICR reads the magnetic-ink code line at the bottom of bank cheques."
+   ],
+   [
+    "DPI stands for",
+    "Dots Per Inch",
+    "High Definition Multimedia Interface",
+    "Uninterruptible Power Supply",
+    "Cathode Ray Tube",
+    "DPI measures the sharpness of a printer or scanner: more dots give finer detail."
+   ],
+   [
+    "PPM stands for",
+    "Pages Per Minute",
+    "Liquid Crystal Display",
+    "Cathode Ray Tube",
+    "Video Graphics Array",
+    "PPM measures the speed of inkjet and laser printers."
+   ],
+   [
+    "HDMI stands for",
+    "High Definition Multimedia Interface",
+    "Liquid Crystal Display",
+    "Arithmetic Logic Unit",
+    "Integrated Circuit",
+    "HDMI carries digital video and audio together on one cable."
+   ],
+   [
+    "VGA stands for",
+    "Video Graphics Array",
+    "Switched Mode Power Supply",
+    "Liquid Crystal Display",
+    "Pages Per Minute",
+    "VGA is an older analogue video connector that carries picture only, not sound."
+   ],
+   [
+    "Which short form is used for Video Graphics Array?",
+    "VGA",
+    "DPI",
+    "ALU",
+    "CPU",
+    "VGA is an older analogue video connector that carries picture only, not sound."
+   ],
+   [
+    "OS stands for",
+    "Operating System",
+    "Integrated Development Environment",
+    "Power On Self Test",
+    "Graphical User Interface",
+    "The OS manages hardware and resources and gives programs a way to run."
+   ],
+   [
+    "GUI stands for",
+    "Graphical User Interface",
+    "Power On Self Test",
+    "Operating System",
+    "Integrated Development Environment",
+    "A GUI lets users work with windows, icons and a pointer."
+   ],
+   [
+    "CLI stands for",
+    "Command Line Interface",
+    "Basic Input Output System",
+    "Operating System",
+    "Power On Self Test",
+    "In a CLI the user types commands as text."
+   ],
+   [
+    "IDE stands for",
+    "Integrated Development Environment",
+    "Unified Extensible Firmware Interface",
+    "Graphical User Interface",
+    "Basic Input Output System",
+    "An IDE puts the editor, compiler or interpreter and debugger in one program."
+   ],
+   [
+    "SQL stands for",
+    "Structured Query Language",
+    "Relational Database Management System",
+    "Database Management System",
+    "Open Database Connectivity",
+    "SQL is the standard language to query and change relational databases."
+   ],
+   [
+    "DBMS stands for",
+    "Database Management System",
+    "Relational Database Management System",
+    "Structured Query Language",
+    "Open Database Connectivity",
+    "A DBMS stores, retrieves and protects data for users and programs."
+   ],
+   [
+    "Which short form is used for Database Management System?",
+    "DBMS",
+    "RDBMS",
+    "ODBC",
+    "SQL",
+    "A DBMS stores, retrieves and protects data for users and programs."
+   ],
+   [
+    "RDBMS stands for",
+    "Relational Database Management System",
+    "Structured Query Language",
+    "Open Database Connectivity",
+    "Database Management System",
+    "An RDBMS keeps data in related tables linked by keys."
+   ],
+   [
+    "ODBC stands for",
+    "Open Database Connectivity",
+    "Database Management System",
+    "Relational Database Management System",
+    "Structured Query Language",
+    "ODBC is a standard interface that lets one application work with many database systems."
+   ],
+   [
+    "LAN stands for",
+    "Local Area Network",
+    "Global System for Mobile Communications",
+    "User Datagram Protocol",
+    "Multimedia Messaging Service",
+    "A LAN covers a small area such as a home, office or campus building."
+   ],
+   [
+    "MAN stands for",
+    "Metropolitan Area Network",
+    "Wireless Fidelity (popular expansion)",
+    "Global Positioning System",
+    "Transmission Control Protocol",
+    "A MAN covers a city or a large town."
+   ],
+   [
+    "WAN stands for",
+    "Wide Area Network",
+    "Network Interface Card",
+    "Personal Area Network",
+    "Media Access Control",
+    "A WAN spans countries or continents; the Internet is the largest one."
+   ],
+   [
+    "PAN stands for",
+    "Personal Area Network",
+    "Network Interface Card",
+    "Transmission Control Protocol",
+    "Short Message Service",
+    "A PAN links devices close to one person, for example over Bluetooth."
+   ],
+   [
+    "Which short form is used for Personal Area Network?",
+    "PAN",
+    "LAN",
+    "IMEI",
+    "MAC",
+    "A PAN links devices close to one person, for example over Bluetooth."
+   ],
+   [
+    "VPN stands for",
+    "Virtual Private Network",
+    "User Datagram Protocol",
+    "Domain Name System",
+    "Local Area Network",
+    "A VPN sends traffic through an encrypted tunnel over a public network."
+   ],
+   [
+    "NIC stands for",
+    "Network Interface Card",
+    "Virtual Private Network",
+    "Global System for Mobile Communications",
+    "Wireless Fidelity (popular expansion)",
+    "The NIC is the hardware that connects a computer to a network and has a MAC address."
+   ],
+   [
+    "MAC stands for",
+    "Media Access Control",
+    "Dynamic Host Configuration Protocol",
+    "Virtual Private Network",
+    "Metropolitan Area Network",
+    "MAC is the data link sublayer that controls access to the shared medium; a MAC address is 48 bits."
+   ],
+   [
+    "IP stands for",
+    "Internet Protocol",
+    "Subscriber Identity Module",
+    "Global Positioning System",
+    "Short Message Service",
+    "IP addresses packets and routes them between networks at the network layer."
+   ],
+   [
+    "TCP stands for",
+    "Transmission Control Protocol",
+    "Global Positioning System",
+    "Multimedia Messaging Service",
+    "Personal Area Network",
+    "TCP is connection-oriented and delivers data reliably and in order."
+   ],
+   [
+    "UDP stands for",
+    "User Datagram Protocol",
+    "International Mobile Equipment Identity",
+    "Global Positioning System",
+    "Metropolitan Area Network",
+    "UDP is connectionless and fast, with no delivery guarantee; streaming and DNS use it."
+   ],
+   [
+    "Which short form is used for User Datagram Protocol?",
+    "UDP",
+    "MAC",
+    "WAN",
+    "MMS",
+    "UDP is connectionless and fast, with no delivery guarantee; streaming and DNS use it."
+   ],
+   [
+    "DNS stands for",
+    "Domain Name System",
+    "Subscriber Identity Module",
+    "Network Interface Card",
+    "Personal Area Network",
+    "DNS translates names such as example.com into IP addresses."
+   ],
+   [
+    "DHCP stands for",
+    "Dynamic Host Configuration Protocol",
+    "Domain Name System",
+    "Metropolitan Area Network",
+    "Personal Area Network",
+    "DHCP gives a device its IP address and other settings automatically."
+   ],
+   [
+    "HTTP stands for",
+    "HyperText Transfer Protocol",
+    "HyperText Transfer Protocol Secure",
+    "Cascading Style Sheets",
+    "Simple Mail Transfer Protocol",
+    "HTTP carries web pages between browser and server, normally on port 80."
+   ],
+   [
+    "HTTPS stands for",
+    "HyperText Transfer Protocol Secure",
+    "Extensible Markup Language",
+    "File Transfer Protocol",
+    "Uniform Resource Locator",
+    "HTTPS is HTTP protected by TLS encryption, normally on port 443."
+   ],
+   [
+    "FTP stands for",
+    "File Transfer Protocol",
+    "Cascading Style Sheets",
+    "HyperText Transfer Protocol",
+    "HyperText Transfer Protocol Secure",
+    "FTP transfers files between computers using ports 21 and 20."
+   ],
+   [
+    "SMTP stands for",
+    "Simple Mail Transfer Protocol",
+    "Post Office Protocol version 3",
+    "Cascading Style Sheets",
+    "World Wide Web",
+    "SMTP sends and forwards email, classically on port 25."
+   ],
+   [
+    "Which short form is used for Simple Mail Transfer Protocol?",
+    "SMTP",
+    "FTP",
+    "IMAP",
+    "URL",
+    "SMTP sends and forwards email, classically on port 25."
+   ],
+   [
+    "POP3 stands for",
+    "Post Office Protocol version 3",
+    "Cascading Style Sheets",
+    "Uniform Resource Locator",
+    "HyperText Markup Language",
+    "POP3 downloads mail to the device, usually removing it from the server."
+   ],
+   [
+    "IMAP stands for",
+    "Internet Message Access Protocol",
+    "HyperText Transfer Protocol Secure",
+    "Internet Service Provider",
+    "HyperText Markup Language",
+    "IMAP keeps mail on the server so that all devices stay in step."
+   ],
+   [
+    "URL stands for",
+    "Uniform Resource Locator",
+    "HyperText Markup Language",
+    "Internet Service Provider",
+    "Cascading Style Sheets",
+    "A URL is the full address of a resource, including protocol, host and path."
+   ],
+   [
+    "WWW stands for",
+    "World Wide Web",
+    "Post Office Protocol version 3",
+    "HyperText Transfer Protocol Secure",
+    "File Transfer Protocol",
+    "The web is the system of linked pages that runs on top of the Internet."
+   ],
+   [
+    "HTML stands for",
+    "HyperText Markup Language",
+    "HyperText Transfer Protocol Secure",
+    "Internet Message Access Protocol",
+    "Post Office Protocol version 3",
+    "HTML describes the structure of a web page using tags."
+   ],
+   [
+    "XML stands for",
+    "Extensible Markup Language",
+    "World Wide Web",
+    "File Transfer Protocol",
+    "HyperText Markup Language",
+    "XML stores and carries data using tags that you define yourself."
+   ],
+   [
+    "Which short form is used for Extensible Markup Language?",
+    "XML",
+    "HTTP",
+    "SMTP",
+    "HTML",
+    "XML stores and carries data using tags that you define yourself."
+   ],
+   [
+    "CSS stands for",
+    "Cascading Style Sheets",
+    "Internet Message Access Protocol",
+    "File Transfer Protocol",
+    "HyperText Markup Language",
+    "CSS controls the look of a web page: colours, fonts and layout."
+   ],
+   [
+    "ISP stands for",
+    "Internet Service Provider",
+    "HyperText Transfer Protocol",
+    "HyperText Markup Language",
+    "Post Office Protocol version 3",
+    "An ISP is a company that provides Internet connections to users."
+   ],
+   [
+    "SSL stands for",
+    "Secure Sockets Layer",
+    "Indian Computer Emergency Response Team",
+    "Transport Layer Security",
+    "Personal Identification Number",
+    "SSL was the first protocol for encrypting web links; TLS has replaced it."
+   ],
+   [
+    "TLS stands for",
+    "Transport Layer Security",
+    "Distributed Denial of Service",
+    "Personal Identification Number",
+    "One Time Password",
+    "TLS encrypts data in transit and checks the server's identity; it succeeded SSL."
+   ],
+   [
+    "OTP stands for",
+    "One Time Password",
+    "Personal Identification Number",
+    "Transport Layer Security",
+    "Indian Computer Emergency Response Team",
+    "An OTP is valid for only one login or transaction, so a stolen old one is useless."
+   ],
+   [
+    "PIN stands for",
+    "Personal Identification Number",
+    "Indian Computer Emergency Response Team",
+    "Transport Layer Security",
+    "Distributed Denial of Service",
+    "A PIN is a short secret number used with a card or a device."
+   ],
+   [
+    "Which short form is used for Personal Identification Number?",
+    "PIN",
+    "TLS",
+    "CAPTCHA",
+    "CERT-In",
+    "A PIN is a short secret number used with a card or a device."
+   ],
+   [
+    "CAPTCHA stands for",
+    "Completely Automated Public Turing test to tell Computers and Humans Apart",
+    "Transport Layer Security",
+    "Distributed Denial of Service",
+    "Personal Identification Number",
+    "A CAPTCHA is a small test that helps a website block automated bots."
+   ],
+   [
+    "DDoS stands for",
+    "Distributed Denial of Service",
+    "One Time Password",
+    "Secure Sockets Layer",
+    "Completely Automated Public Turing test to tell Computers and Humans Apart",
+    "A DDoS attack floods a service from many machines so that real users cannot reach it."
+   ],
+   [
+    "GPS stands for",
+    "Global Positioning System",
+    "Media Access Control",
+    "Dynamic Host Configuration Protocol",
+    "Subscriber Identity Module",
+    "GPS finds position from timing signals sent by satellites."
+   ],
+   [
+    "GSM stands for",
+    "Global System for Mobile Communications",
+    "Dynamic Host Configuration Protocol",
+    "Multimedia Messaging Service",
+    "Wide Area Network",
+    "GSM is the 2G digital mobile standard that introduced the SIM card."
+   ],
+   [
+    "SIM stands for",
+    "Subscriber Identity Module",
+    "Internet Protocol",
+    "Personal Area Network",
+    "Multimedia Messaging Service",
+    "The SIM identifies the subscriber to the mobile network."
+   ],
+   [
+    "Which short form is used for Subscriber Identity Module?",
+    "SIM",
+    "IMEI",
+    "MAC",
+    "DNS",
+    "The SIM identifies the subscriber to the mobile network."
+   ],
+   [
+    "IMEI stands for",
+    "International Mobile Equipment Identity",
+    "Media Access Control",
+    "Subscriber Identity Module",
+    "Local Area Network",
+    "The IMEI is a 15-digit number that identifies a phone itself, not the subscriber."
+   ],
+   [
+    "SMS stands for",
+    "Short Message Service",
+    "Subscriber Identity Module",
+    "Dynamic Host Configuration Protocol",
+    "Wide Area Network",
+    "A standard SMS carries up to 160 characters of text."
+   ],
+   [
+    "MMS stands for",
+    "Multimedia Messaging Service",
+    "Personal Area Network",
+    "Wireless Fidelity (popular expansion)",
+    "Media Access Control",
+    "MMS sends pictures, audio or video over the mobile network."
+   ],
+   [
+    "ATM stands for",
+    "Automated Teller Machine",
+    "Card Verification Value",
+    "Real Time Gross Settlement",
+    "Immediate Payment Service",
+    "An ATM lets customers withdraw cash and check balances without visiting a counter."
+   ],
+   [
+    "UPI stands for",
+    "Unified Payments Interface",
+    "Core Banking Solution",
+    "National Electronic Funds Transfer",
+    "National Payments Corporation of India",
+    "UPI, run by NPCI, moves money instantly between bank accounts from a phone."
+   ],
+   [
+    "NEFT stands for",
+    "National Electronic Funds Transfer",
+    "National Payments Corporation of India",
+    "Card Verification Value",
+    "Immediate Payment Service",
+    "NEFT settles transfers in half-hourly batches, all day and all year."
+   ],
+   [
+    "Which short form is used for National Electronic Funds Transfer?",
+    "NEFT",
+    "UPI",
+    "RTGS",
+    "POS",
+    "NEFT settles transfers in half-hourly batches, all day and all year."
+   ],
+   [
+    "RTGS stands for",
+    "Real Time Gross Settlement",
+    "National Electronic Funds Transfer",
+    "Automated Teller Machine",
+    "Unified Payments Interface",
+    "RTGS settles each large transfer individually at once; the minimum is 2 lakh rupees."
+   ],
+   [
+    "IMPS stands for",
+    "Immediate Payment Service",
+    "Card Verification Value",
+    "National Electronic Funds Transfer",
+    "Indian Financial System Code",
+    "IMPS gives instant bank transfers at any time, including holidays."
+   ],
+   [
+    "IFSC stands for",
+    "Indian Financial System Code",
+    "Card Verification Value",
+    "Core Banking Solution",
+    "Unified Payments Interface",
+    "An IFSC is an 11-character code that identifies a bank branch."
+   ],
+   [
+    "CBS stands for",
+    "Core Banking Solution",
+    "Point of Sale",
+    "National Electronic Funds Transfer",
+    "Automated Teller Machine",
+    "CBS connects all branches of a bank so that customers can bank at any of them."
+   ],
+   [
+    "NPCI stands for",
+    "National Payments Corporation of India",
+    "Automated Teller Machine",
+    "Unified Payments Interface",
+    "Immediate Payment Service",
+    "NPCI runs retail payment systems such as UPI, IMPS and RuPay."
+   ],
+   [
+    "CVV stands for",
+    "Card Verification Value",
+    "National Electronic Funds Transfer",
+    "Core Banking Solution",
+    "National Payments Corporation of India",
+    "The CVV is the security code printed on a card to check that the card is in hand."
+   ],
+   [
+    "Which short form is used for Card Verification Value?",
+    "CVV",
+    "RTGS",
+    "POS",
+    "ATM",
+    "The CVV is the security code printed on a card to check that the card is in hand."
+   ],
+   [
+    "POS stands for",
+    "Point of Sale",
+    "Immediate Payment Service",
+    "Real Time Gross Settlement",
+    "National Electronic Funds Transfer",
+    "A POS terminal is where a customer pays at a shop, usually by card or QR code."
+   ],
+   [
+    "PDF stands for",
+    "Portable Document Format",
+    "Graphics Interchange Format",
+    "Portable Network Graphics",
+    "Moving Picture Experts Group",
+    "PDF keeps the same layout on every device."
+   ],
+   [
+    "JPEG stands for",
+    "Joint Photographic Experts Group",
+    "Portable Network Graphics",
+    "Moving Picture Experts Group",
+    "Graphics Interchange Format",
+    "JPEG uses lossy compression and suits photographs."
+   ],
+   [
+    "GIF stands for",
+    "Graphics Interchange Format",
+    "Joint Photographic Experts Group",
+    "Portable Document Format",
+    "Moving Picture Experts Group",
+    "GIF is limited to 256 colours and supports simple animation."
+   ],
+   [
+    "PNG stands for",
+    "Portable Network Graphics",
+    "Moving Picture Experts Group",
+    "Graphics Interchange Format",
+    "Joint Photographic Experts Group",
+    "PNG uses lossless compression and supports transparency."
+   ],
+   [
+    "MPEG stands for",
+    "Moving Picture Experts Group",
+    "Joint Photographic Experts Group",
+    "Graphics Interchange Format",
+    "Portable Document Format",
+    "MPEG defines compression standards for video and audio."
+   ],
+   [
+    "Which short form is used for Moving Picture Experts Group?",
+    "MPEG",
+    "PDF",
+    "JPEG",
+    "PNG",
+    "MPEG defines compression standards for video and audio."
+   ],
+   [
+    "ASCII stands for",
+    "American Standard Code for Information Interchange",
+    "Unified Payments Interface",
+    "Central Processing Unit",
+    "Indian Computer Emergency Response Team",
+    "ASCII is a 7-bit code with 128 characters."
+   ],
+   [
+    "BCD stands for",
+    "Binary Coded Decimal",
+    "Artificial Intelligence",
+    "Uninterruptible Power Supply",
+    "Light Emitting Diode",
+    "BCD stores each decimal digit separately in 4 bits."
+   ],
+   [
+    "EBCDIC stands for",
+    "Extended Binary Coded Decimal Interchange Code",
+    "Switched Mode Power Supply",
+    "Extensible Markup Language",
+    "Real Time Gross Settlement",
+    "EBCDIC is an 8-bit character code used mainly on IBM mainframes."
+   ],
+   [
+    "IC stands for",
+    "Integrated Circuit",
+    "Pages Per Minute",
+    "Arithmetic Logic Unit",
+    "Light Emitting Diode",
+    "An IC packs many electronic components onto one chip; it marks the third generation."
+   ],
+   [
+    "VLSI stands for",
+    "Very Large Scale Integration",
+    "Central Processing Unit",
+    "Uninterruptible Power Supply",
+    "Dots Per Inch",
+    "VLSI puts very many transistors on one chip and made the microprocessor common."
+   ],
+   [
+    "ENIAC stands for",
+    "Electronic Numerical Integrator and Computer",
+    "International Business Machines",
+    "Electronic Discrete Variable Automatic Computer",
+    "Universal Automatic Computer",
+    "ENIAC, completed in 1945, was an early general-purpose electronic computer using vacuum tubes."
+   ],
+   [
+    "Which short form is used for Electronic Numerical Integrator and Computer?",
+    "ENIAC",
+    "IBM",
+    "UNIVAC",
+    "EDVAC",
+    "ENIAC, completed in 1945, was an early general-purpose electronic computer using vacuum tubes."
+   ],
+   [
+    "UNIVAC stands for",
+    "Universal Automatic Computer",
+    "Electronic Numerical Integrator and Computer",
+    "Electronic Discrete Variable Automatic Computer",
+    "International Business Machines",
+    "UNIVAC I, delivered in 1951, was one of the first commercial computers."
+   ],
+   [
+    "EDVAC stands for",
+    "Electronic Discrete Variable Automatic Computer",
+    "Electronic Numerical Integrator and Computer",
+    "Universal Automatic Computer",
+    "International Business Machines",
+    "EDVAC was an early design that stored programs in memory."
+   ],
+   [
+    "IBM stands for",
+    "International Business Machines",
+    "Electronic Numerical Integrator and Computer",
+    "Universal Automatic Computer",
+    "Electronic Discrete Variable Automatic Computer",
+    "IBM is a long-established American computer company that introduced the IBM PC in 1981."
+   ],
+   [
+    "CERT-In stands for",
+    "Indian Computer Emergency Response Team",
+    "Completely Automated Public Turing test to tell Computers and Humans Apart",
+    "Distributed Denial of Service",
+    "Transport Layer Security",
+    "CERT-In is India's national agency for responding to cyber security incidents."
+   ],
+   [
+    "ICT stands for",
+    "Information and Communication Technology",
+    "Computer Aided Manufacturing",
+    "Internet of Things",
+    "Enterprise Resource Planning",
+    "ICT covers computing together with communication technologies."
+   ],
+   [
+    "IT stands for",
+    "Information Technology",
+    "Computer Aided Design",
+    "Computer Aided Manufacturing",
+    "Enterprise Resource Planning",
+    "IT is the use of computers and networks to store, process and share information."
+   ],
+   [
+    "Which short form is used for Information Technology?",
+    "IT",
+    "CAD",
+    "AI",
+    "IoT",
+    "IT is the use of computers and networks to store, process and share information."
+   ],
+   [
+    "AI stands for",
+    "Artificial Intelligence",
+    "Computer Aided Design",
+    "Information Technology",
+    "Enterprise Resource Planning",
+    "AI makes machines do tasks that need human-like judgement, such as recognising speech."
+   ],
+   [
+    "IoT stands for",
+    "Internet of Things",
+    "Information Technology",
+    "Enterprise Resource Planning",
+    "Information and Communication Technology",
+    "IoT connects everyday devices with sensors to the Internet."
+   ],
+   [
+    "ERP stands for",
+    "Enterprise Resource Planning",
+    "Internet of Things",
+    "Computer Aided Manufacturing",
+    "Artificial Intelligence",
+    "ERP software joins an organisation's finance, stock, HR and other work in one system."
+   ],
+   [
+    "CAD stands for",
+    "Computer Aided Design",
+    "Information and Communication Technology",
+    "Information Technology",
+    "Internet of Things",
+    "CAD is used to draw and model designs on a computer."
+   ],
+   [
+    "CAM stands for",
+    "Computer Aided Manufacturing",
+    "Information and Communication Technology",
+    "Information Technology",
+    "Artificial Intelligence",
+    "CAM uses computers to control manufacturing machines."
+   ]
+  ],
+  "mem": [
+   [
+    "SDRAM is DRAM that works in step with the",
+    "System clock",
+    "Keyboard",
+    "Hard disk motor",
+    "Printer",
+    "Synchronous DRAM times its transfers to the system clock, so the CPU knows when data will be ready."
+   ]
+  ],
+  "word": [
+   [
+    "Which extension belongs to a macro-enabled Word document?",
+    ".docm",
+    ".docx",
+    ".rtf",
+    ".txt",
+    "A .docm file can store macros; a normal .docx file cannot."
+   ]
+  ],
+  "keys": [
+   [
+    "Which shortcut locks the computer so that the password is needed again?",
+    "Win+L",
+    "Win+K",
+    "Ctrl+L",
+    "Alt+L",
+    "Win+L shows the lock screen at once and keeps all programs running."
+   ]
+  ],
+  "net": [
+   [
+    "IPv6 loopback?",
+    "::1",
+    "127::",
+    "FF::1",
+    "1::0",
+    "::1 is written with a double colon standing for a run of zero groups; IPv4 uses 127.0.0.1."
+   ]
+  ],
+  "sch_html": [
+   [
+    "Which element creates a paragraph?",
+    "<p>",
+    "<para>",
+    "<pg>",
+    "<text>",
+    "The p element marks a block of text; browsers add space before and after it."
+   ]
+  ]
+ }
+}
