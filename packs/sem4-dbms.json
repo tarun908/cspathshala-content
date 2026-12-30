@@ -1,0 +1,109 @@
+{
+ "syllabus": {
+  "CS-401": {
+   "books": "Silberschatz, Korth and Sudarshan, Database System Concepts; Elmasri and Navathe, Fundamentals of Database Systems",
+   "units": [
+    {
+     "t": "Unit I: Introduction and the Entity–Relationship Model",
+     "n": [
+      [
+       "1.1 Data, database and database management system",
+       "<p><b>Data</b> are raw facts such as a roll number, a name or a mark. When data are arranged so that they answer a question, they become <b>information</b>. The number 82 alone tells us little; \"Ravi scored 82 marks in mathematics\" is information.</p><p>A <b>database</b> is an organised collection of related data about some part of the real world, stored so that it can be searched and changed easily. A college database holds students, teachers, courses and marks.</p><p>A <b>database management system</b> is the software that creates the database and lets people store, read, change and protect the data. MySQL, PostgreSQL and Oracle Database are examples. The database together with this software is called a <b>database system</b>.</p><h3>Where it is used</h3><ul><li>Banking: accounts, deposits and transfers</li><li>Railways: seats, bookings and cancellations</li><li>Colleges: admissions, attendance and results</li><li>Online shopping: products, orders and payments</li></ul>"
+      ],
+      [
+       "1.2 File system and database management system",
+       "<p>Before database management systems, each program kept its own files. Suppose the college office and the library each keep a separate file of students. If Asha changes her address and only the office file is updated, the two files now disagree. This single example shows most of the problems of the file system.</p><table><tr><th>Problem in a file system</th><th>Meaning</th><th>How a database management system helps</th></tr><tr><td>Data redundancy</td><td>The same data are stored many times</td><td>Data are stored once and shared</td></tr><tr><td>Data inconsistency</td><td>Copies of the same data disagree</td><td>One copy means one value</td></tr><tr><td>Difficult access</td><td>A new question needs a new program</td><td>A query language answers new questions</td></tr><tr><td>Integrity problems</td><td>Rules such as marks between 0 and 100 are hidden inside programs</td><td>Rules are declared in the database</td></tr><tr><td>Atomicity problems</td><td>A money transfer can stop half way</td><td>Transactions finish fully or not at all</td></tr><tr><td>Concurrent access problems</td><td>Two users can overwrite each other's work</td><td>Concurrency control orders the changes</td></tr><tr><td>Security problems</td><td>It is hard to limit who sees what</td><td>Permissions are given to each user</td></tr></table><p>A database management system also has costs: the software, stronger hardware, trained staff, and the risk that one failure affects everyone. For a very small and simple task, a plain file can still be the better choice.</p>"
+      ],
+      [
+       "1.3 Three schema architecture",
+       "<p>A <b>schema</b> is the design of the database, for example the list of tables and their columns. An <b>instance</b> is the data present at one moment. The schema changes rarely; the instance changes all the time.</p><p>The three schema architecture, proposed by the ANSI and SPARC committee, separates what users see from how data are stored.</p><table><tr><th>Level</th><th>What it describes</th><th>College example</th></tr><tr><td>External level (view level)</td><td>The part one group of users sees</td><td>A student sees only his or her own marks</td></tr><tr><td>Conceptual level (logical level)</td><td>All data, their relationships and rules</td><td>Student, Course and Enrolment tables</td></tr><tr><td>Internal level (physical level)</td><td>How data are stored on disk</td><td>Files, records and indexes</td></tr></table><p>A <b>mapping</b> converts a request from one level to the next: external to conceptual, and conceptual to internal.</p><h3>Data independence</h3><p><b>Logical data independence</b> means the conceptual schema can change, for example by adding a new column, without rewriting the views and programs that do not use it.</p><p><b>Physical data independence</b> means storage can change, for example by adding an index or moving to a faster disk, without changing the conceptual schema. Physical independence is easier to achieve than logical independence.</p>"
+      ],
+      [
+       "1.4 Data models",
+       "<p>A <b>data model</b> is a set of ideas for describing data, the links between them and the rules they follow.</p><table><tr><th>Model</th><th>How data look</th><th>Strength and limit</th></tr><tr><td>Hierarchical</td><td>A tree; each child has one parent</td><td>Fast for tree data; poor for many-to-many links</td></tr><tr><td>Network</td><td>A graph; a child can have many parents</td><td>Flexible; programs are complex</td></tr><tr><td>Relational</td><td>Tables of rows and columns</td><td>Simple and widely used; joins can be costly on very large data</td></tr><tr><td>Entity–Relationship</td><td>Entities and relationships drawn as a diagram</td><td>Used to design a database</td></tr><tr><td>Object oriented</td><td>Objects with data and methods</td><td>Suits complex data; less widely used</td></tr><tr><td>Semi-structured</td><td>Documents such as XML or JSON</td><td>Flexible structure; fewer fixed rules</td></tr></table><p>In the relational model, proposed by Edgar F. Codd in 1970, a table is called a <b>relation</b>, a row a <b>tuple</b> and a column an <b>attribute</b>.</p>"
+      ],
+      [
+       "1.5 Database languages",
+       "<p>Users talk to the database through languages. In practice they are all parts of Structured Query Language (SQL).</p><table><tr><th>Language</th><th>Purpose</th><th>Commands</th></tr><tr><td>Data definition language</td><td>Create and change the structure</td><td>CREATE, ALTER, DROP, TRUNCATE</td></tr><tr><td>Data manipulation language</td><td>Read and change the data</td><td>SELECT, INSERT, UPDATE, DELETE</td></tr><tr><td>Data control language</td><td>Give and take permissions</td><td>GRANT, REVOKE</td></tr><tr><td>Transaction control language</td><td>Keep or undo changes</td><td>COMMIT, ROLLBACK, SAVEPOINT</td></tr></table><pre>CREATE TABLE Student (\n  roll_no INT PRIMARY KEY,\n  name    VARCHAR(50) NOT NULL,\n  marks   INT CHECK (marks BETWEEN 0 AND 100)\n);\nINSERT INTO Student VALUES (1, 'Asha', 82);\nSELECT name FROM Student WHERE marks &gt; 75;</pre><p>A <b>procedural</b> language says what is wanted and how to get it. A <b>declarative</b> language says only what is wanted. SQL queries are mainly declarative: the system decides how to run them.</p>"
+      ],
+      [
+       "1.6 Database users and the database administrator",
+       "<table><tr><th>User</th><th>What they do</th></tr><tr><td>Naive users</td><td>Use ready screens, such as a bank clerk or a person at a cash machine</td></tr><tr><td>Application programmers</td><td>Write the programs that use the database</td></tr><tr><td>Sophisticated users</td><td>Write their own queries, such as analysts</td></tr><tr><td>Specialised users</td><td>Build special applications, such as design or expert systems</td></tr></table><h3>Duties of the database administrator</h3><ul><li>Define the schema and storage structure</li><li>Create users and give permissions</li><li>Take backups and recover the database after a failure</li><li>Watch performance and add indexes where needed</li><li>Plan disk space and software upgrades</li></ul>"
+      ],
+      [
+       "1.7 Structure of a database management system",
+       "<table><tr><th>Part</th><th>Work</th></tr><tr><td>Query processor</td><td>Checks a query, finds a good plan and runs it</td></tr><tr><td>Data definition interpreter</td><td>Records table definitions in the data dictionary</td></tr><tr><td>Data manipulation compiler</td><td>Translates data requests into low level instructions</td></tr><tr><td>Storage manager</td><td>Moves data between disk and memory</td></tr><tr><td>Buffer manager</td><td>Keeps often used blocks in main memory</td></tr><tr><td>Transaction manager</td><td>Keeps the database correct during failures and concurrent use</td></tr><tr><td>Data dictionary</td><td>Stores data about data: tables, columns, rules and users</td></tr></table>"
+      ],
+      [
+       "1.8 Entity–Relationship model: entities and attributes",
+       "<p>Peter Chen proposed the Entity–Relationship model in 1976. It is used to plan a database before any table is created.</p><p>An <b>entity</b> is a thing that can be told apart from other things, such as one student. An <b>entity set</b> is a group of similar entities, such as all students. An <b>attribute</b> is a property of an entity.</p><table><tr><th>Attribute type</th><th>Meaning</th><th>Example</th><th>Symbol</th></tr><tr><td>Simple</td><td>Cannot be divided</td><td>Age</td><td>Oval</td></tr><tr><td>Composite</td><td>Made of parts</td><td>Name: first and last</td><td>Oval joined to smaller ovals</td></tr><tr><td>Single valued</td><td>One value</td><td>Date of birth</td><td>Oval</td></tr><tr><td>Multivalued</td><td>Many values</td><td>Phone numbers</td><td>Double oval</td></tr><tr><td>Derived</td><td>Calculated from other data</td><td>Age from date of birth</td><td>Dashed oval</td></tr><tr><td>Key</td><td>Identifies each entity</td><td>Roll number</td><td>Underlined name</td></tr></table><p>An entity set is drawn as a <b>rectangle</b> and a relationship set as a <b>diamond</b>.</p>"
+      ],
+      [
+       "1.9 Relationships and mapping constraints",
+       "<p>A <b>relationship</b> links entities, for example a student <i>enrols in</i> a course. The <b>degree</b> is the number of entity sets taking part: unary (an employee manages employees), binary (the most common) or ternary.</p><table><tr><th>Cardinality</th><th>Meaning</th><th>Example</th></tr><tr><td>One to one</td><td>One entity links with at most one</td><td>A college has one principal</td></tr><tr><td>One to many</td><td>One links with many</td><td>A department has many teachers</td></tr><tr><td>Many to one</td><td>Many link with one</td><td>Many students belong to one branch</td></tr><tr><td>Many to many</td><td>Many link with many</td><td>Students and courses</td></tr></table><p><b>Total participation</b> means every entity must take part, for example every loan must belong to a customer. It is drawn with a double line. <b>Partial participation</b> means some entities may not take part.</p>"
+      ],
+      [
+       "1.10 Keys and weak entity sets",
+       "<table><tr><th>Key</th><th>Meaning</th></tr><tr><td>Super key</td><td>Any set of attributes that identifies a row</td></tr><tr><td>Candidate key</td><td>A super key with no extra attribute</td></tr><tr><td>Primary key</td><td>The candidate key chosen to identify rows; it cannot be empty</td></tr><tr><td>Alternate key</td><td>A candidate key that was not chosen</td></tr><tr><td>Foreign key</td><td>An attribute that refers to the primary key of another table</td></tr><tr><td>Composite key</td><td>A key with more than one attribute</td></tr></table><p>For Student(roll_no, email, name), {roll_no, name} is a super key, while roll_no and email are candidate keys. If roll_no is the primary key, email is an alternate key.</p><p>A <b>weak entity set</b> has no key of its own. It depends on an owner entity set. A dependant of an employee is identified by the employee number together with the dependant's name, which is called the <b>partial key</b>. A weak entity set is drawn as a double rectangle and its identifying relationship as a double diamond.</p>"
+      ],
+      [
+       "1.11 Extended features and design issues",
+       "<p><b>Specialisation</b> divides an entity set into sub groups, from top to bottom: Person into Student and Teacher. <b>Generalisation</b> combines entity sets into a higher one, from bottom to top: Car and Truck into Vehicle. The lower sets inherit the attributes of the higher set.</p><p><b>Aggregation</b> treats a relationship as an entity so that it can take part in another relationship, for example a guide who monitors the relationship \"student works on project\".</p><h3>Design issues</h3><ul><li>Should something be an attribute or an entity? Phone becomes an entity if we must store details about each phone.</li><li>Should something be an entity or a relationship? An action between entities is usually a relationship.</li><li>Should a ternary relationship be replaced by binary ones? Only if no meaning is lost.</li><li>Where should an attribute of a relationship go? A grade belongs to Enrolment, not to Student or Course.</li></ul>"
+      ],
+      [
+       "1.12 Converting an Entity–Relationship diagram into tables",
+       "<table><tr><th>In the diagram</th><th>In the tables</th></tr><tr><td>Strong entity set</td><td>One table; its key is the primary key</td></tr><tr><td>Composite attribute</td><td>One column for each part</td></tr><tr><td>Multivalued attribute</td><td>A separate table with the owner key</td></tr><tr><td>Derived attribute</td><td>Usually not stored</td></tr><tr><td>Weak entity set</td><td>A table whose primary key is the owner key and the partial key</td></tr><tr><td>One to many relationship</td><td>Put the key of the one side into the many side</td></tr><tr><td>Many to many relationship</td><td>A new table holding both keys and the relationship attributes</td></tr><tr><td>One to one relationship</td><td>Put one key into the other table, preferably on the total side</td></tr></table><h3>Worked example</h3><p>Students enrol in courses, many to many, and each enrolment has a grade. This gives three tables:</p><pre>Student(roll_no, name)\nCourse(course_id, title)\nEnrolment(roll_no, course_id, grade)\n  primary key: (roll_no, course_id)\n  foreign keys: roll_no, course_id</pre>"
+      ]
+     ],
+     "q": [
+      [
+       2,
+       "What is a database management system?",
+       "It is software that creates a database and lets users store, read, change and protect data, for example MySQL or Oracle Database."
+      ],
+      [
+       2,
+       "Differentiate schema and instance.",
+       "The schema is the design of the database and changes rarely. An instance is the data present at a particular moment and changes often."
+      ],
+      [
+       2,
+       "What is a weak entity set?",
+       "An entity set without a key of its own. It is identified by the key of its owner together with its partial key."
+      ],
+      [
+       2,
+       "Define data independence.",
+       "The ability to change the schema at one level without changing the schema at the next higher level."
+      ],
+      [
+       5,
+       "Explain any five disadvantages of a file system.",
+       "<ul><li>Redundancy: the same data are stored many times.</li><li>Inconsistency: the copies disagree.</li><li>Difficult access: each new question needs a program.</li><li>No atomicity: a transfer can stop half way.</li><li>Weak security: access is hard to limit.</li></ul>"
+      ],
+      [
+       5,
+       "List the duties of a database administrator.",
+       "<ul><li>Defines the schema and storage structure.</li><li>Creates users and permissions.</li><li>Takes backups and performs recovery.</li><li>Monitors and improves performance.</li><li>Plans space and upgrades.</li></ul>"
+      ],
+      [
+       5,
+       "Explain the types of attributes with examples.",
+       "<p>Simple (age), composite (name with first and last parts), single valued (date of birth), multivalued (phone numbers), derived (age from date of birth) and key (roll number).</p>"
+      ],
+      [
+       10,
+       "Explain the three schema architecture with data independence.",
+       "<p>The <b>external level</b> holds user views, the <b>conceptual level</b> describes all data, relationships and rules, and the <b>internal level</b> describes storage. Mappings connect neighbouring levels.</p><p><b>Logical data independence</b> allows the conceptual schema to change without changing unaffected views and programs. <b>Physical data independence</b> allows storage to change without changing the conceptual schema.</p><p>The architecture hides detail, lets each user have a suitable view and makes maintenance easier.</p>"
+      ],
+      [
+       10,
+       "Explain how an Entity–Relationship diagram is converted into relational tables.",
+       "<p>Each strong entity set becomes a table. Composite attributes become separate columns and each multivalued attribute becomes its own table. A weak entity set takes the owner key with its partial key.</p><p>For a one to many relationship the key of the one side goes into the many side. A many to many relationship becomes a new table with both keys. For a one to one relationship either key may be placed in the other table.</p><p>Example: Student(roll_no, name), Course(course_id, title), Enrolment(roll_no, course_id, grade).</p>"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

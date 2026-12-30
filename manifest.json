@@ -1,0 +1,9 @@
+{
+ "format": 1,
+ "packs": [
+  {
+   "file": "packs/sem4-dbms.json",
+   "v": 1
+  }
+ ]
+}
