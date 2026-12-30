@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Delete your CsPathshala account</title>
+<style>body{font-family:system-ui,sans-serif;max-width:440px;margin:auto;padding:20px;line-height:1.6;color:#1d2530}input,button{font:inherit;width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #c6ced8;margin:6px 0}button{background:#b3261e;color:#fff;border:0}button.g{background:#fff;color:#1d2530;border:1px solid #c6ced8}#msg{font-weight:600}</style></head><body>
+<h1>Delete your CsPathshala account</h1>
+<p>This permanently deletes your login, profile details, photo and study progress. It cannot be undone.</p>
+<form id="f"><input id="email" type="email" placeholder="Email" autocomplete="username" required><input id="pass" type="password" placeholder="Password" autocomplete="current-password" required><button>Delete my account</button></form>
+<p>Do you log in with Google?</p><button class="g" id="google" type="button">Sign in with Google and delete</button>
+<p id="msg" role="status"></p><p><a href="privacy.html">Privacy policy</a></p>
+<script type="module">
+import{initializeApp}from"https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+import{getAuth,signInWithEmailAndPassword,signInWithPopup,GoogleAuthProvider,deleteUser,signOut}from"https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+const auth=getAuth(initializeApp({apiKey:"AIzaSyA-cQiKu0T2zQq6wSCXRFW9fWNR9lGLDNI",authDomain:"cspathshala-46c82.firebaseapp.com",projectId:"cspathshala-46c82"}));
+const msg=t=>document.getElementById("msg").textContent=t;
+async function remove(signIn){
+  msg("Please wait…");
+  try{
+    const user=(await signIn()).user;
+    if(!confirm("Delete the account "+user.email+" and all its data?")){await signOut(auth);return msg("Nothing was deleted.")}
+    const url="https://firestore.googleapis.com/v1/projects/cspathshala-46c82/databases/(default)/documents/users/"+user.uid;
+    const r=await fetch(url,{method:"DELETE",headers:{Authorization:"Bearer "+await user.getIdToken()}});
+    if(!r.ok&&r.status!==404)throw new Error("data");
+    await deleteUser(user);msg("Your account and data are deleted.");
+  }catch(e){msg(/invalid-credential|wrong-password|user-not-found/.test(e.code||"")?"Wrong email or password.":"Could not delete the account. Please try again.")}
+}
+document.getElementById("f").onsubmit=e=>{e.preventDefault();remove(()=>signInWithEmailAndPassword(auth,document.getElementById("email").value.trim(),document.getElementById("pass").value))};
+document.getElementById("google").onclick=()=>remove(()=>signInWithPopup(auth,new GoogleAuthProvider()));
+</script></body></html>
