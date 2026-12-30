@@ -19,7 +19,7 @@ async function remove(signIn){
     const r=await fetch(url,{method:"DELETE",headers:{Authorization:"Bearer "+await user.getIdToken()}});
     if(!r.ok&&r.status!==404)throw new Error("data");
     await deleteUser(user);msg("Your account and data are deleted.");
-  }catch(e){msg(/invalid-credential|wrong-password|user-not-found/.test(e.code||"")?"Wrong email or password.":"Could not delete the account. Please try again.")}
+  }catch(e){msg(/invalid-credential|wrong-password|user-not-found/.test(e.code||"")?"Wrong email or password. If you log in with Google, use the Google button below.":"Could not delete the account. Please try again.")}
 }
 document.getElementById("f").onsubmit=e=>{e.preventDefault();remove(()=>signInWithEmailAndPassword(auth,document.getElementById("email").value.trim(),document.getElementById("pass").value))};
 document.getElementById("google").onclick=()=>remove(()=>signInWithPopup(auth,new GoogleAuthProvider()));
