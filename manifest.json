@@ -1,5 +1,16 @@
 {
  "format": 1,
+ "links": {
+  "email": "",
+  "instagram": "",
+  "youtube": "",
+  "telegram": "",
+  "whatsapp": "",
+  "facebook": "",
+  "linkedin": "",
+  "x": "",
+  "app": ""
+ },
  "packs": [
   {
    "file": "packs/sem4-dbms.json",
