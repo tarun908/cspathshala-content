@@ -19,6 +19,10 @@
   {
    "file": "packs/fix-explanations.json",
    "v": 1
+  },
+  {
+   "file": "packs/options-1.json",
+   "v": 1
   }
  ]
 }
