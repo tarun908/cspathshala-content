@@ -15,6 +15,7 @@ async function remove(signIn){
   try{
     const user=(await signIn()).user;
     if(!confirm("Delete the account "+user.email+" and all its data?")){await signOut(auth);return msg("Nothing was deleted.")}
+    if(Date.now()-new Date((await user.getIdTokenResult()).authTime)>240000){await signOut(auth);return msg("The sign-in is old. Please try again. Nothing was deleted.")}
     const url="https://firestore.googleapis.com/v1/projects/cspathshala-46c82/databases/(default)/documents/users/"+user.uid;
     const r=await fetch(url,{method:"DELETE",headers:{Authorization:"Bearer "+await user.getIdToken()}});
     if(!r.ok&&r.status!==404)throw new Error("data");
