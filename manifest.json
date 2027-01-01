@@ -23,6 +23,10 @@
   {
    "file": "packs/options-1.json",
    "v": 3
+  },
+  {
+   "file": "packs/java-course.json",
+   "v": 1
   }
  ]
 }
